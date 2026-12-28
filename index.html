@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RentEase helps you discover comfortable homes for rent.">
+  <title>RentEase | Find your next home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home"><span class="logo-mark">R</span> rent<span>ease</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Discover</a><a href="#listings">Find a home</a><a href="#how">How it works</a>
+    </nav>
+    <div class="header-actions"><button class="text-btn" id="loginBtn">Log in</button><a class="post-btn" href="#contact">List your property <span>↗</span></a></div>
+    <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FIND A PLACE THAT FEELS LIKE HOME</div>
+        <h1>Your next chapter<br>starts <em>at home.</em></h1>
+        <p class="hero-desc">Thoughtfully selected homes, transparent details, and a simpler way to find a place you’ll love.</p>
+        <div class="search-panel">
+          <label><span class="field-icon">⌖</span><span class="field-text"><small>LOCATION</small><input id="locationInput" value="Hyderabad, Telangana" aria-label="Location"></span></label>
+          <label><span class="field-icon">⌂</span><span class="field-text"><small>PROPERTY TYPE</small><select id="typeSelect" aria-label="Property type"><option>Any property</option><option>Apartment</option><option>Independent house</option></select></span></label>
+          <label><span class="field-icon">₹</span><span class="field-text"><small>MONTHLY BUDGET</small><select id="budgetSelect" aria-label="Monthly budget"><option>Any budget</option><option>Below ₹15,000</option><option>₹15,000 – ₹25,000</option><option>₹25,000 – ₹40,000</option></select></span></label>
+          <button class="search-btn" id="searchBtn">Search homes <span>→</span></button>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><i>R</i><i>A</i><i>S</i></div><span><b>Simple home search.</b> Clear choices, less stress.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <div class="photo-sun"></div><div class="building building-back"></div><div class="building building-front"></div>
+          <div class="plant plant-one">✦</div><div class="plant plant-two">✦</div>
+          <div class="photo-caption"><span class="caption-pin">⌖</span><span><b>Homes in Hyderabad</b><small>Find your neighbourhood</small></span></div>
+        </div>
+        <div class="floating-note"><span class="note-icon">♡</span><span><b>Made for your next move</b><small>Explore at your own pace</small></span></div>
+      </div>
+    </section>
+
+    <section class="listings section-wrap" id="listings">
+      <div class="section-top"><div><div class="eyebrow">A GOOD PLACE TO START</div><h2>Homes worth <em>coming home to.</em></h2><p class="section-desc">Explore a few popular picks around Hyderabad.</p></div><a class="view-all" href="#listings">Explore all homes <span>↗</span></a></div>
+      <div class="listing-grid">
+        <article class="listing-card" data-area="Madhapur" data-rent="20000">
+          <div class="listing-image image-one"><span class="tag">FEATURED</span><button class="save-btn" aria-label="Save property">♡</button><span class="image-label">CONTEMPORARY LIVING</span></div>
+          <div class="listing-content"><div class="listing-location">⌖ &nbsp; MADHAPUR, HYDERABAD</div><h3>Sunlit 2 BHK Apartment</h3><div class="property-meta"><span>▦ 2 Beds</span><span>♧ 2 Baths</span><span>▱ 1,180 sq.ft.</span></div><div class="listing-bottom"><div><strong>₹20,000</strong><small> / month</small></div><button class="details-btn" data-property="Sunlit 2 BHK Apartment">View details <span>→</span></button></div></div>
+        </article>
+        <article class="listing-card" data-area="Kukatpally" data-rent="16500">
+          <div class="listing-image image-two"><span class="tag tag-light">GOOD VALUE</span><button class="save-btn" aria-label="Save property">♡</button><span class="image-label">CALM CITY CORNER</span></div>
+          <div class="listing-content"><div class="listing-location">⌖ &nbsp; KUKATPALLY, HYDERABAD</div><h3>Bright Family Apartment</h3><div class="property-meta"><span>▦ 2 Beds</span><span>♧ 2 Baths</span><span>▱ 1,050 sq.ft.</span></div><div class="listing-bottom"><div><strong>₹16,500</strong><small> / month</small></div><button class="details-btn" data-property="Bright Family Apartment">View details <span>→</span></button></div></div>
+        </article>
+        <article class="listing-card" data-area="Gachibowli" data-rent="12000">
+          <div class="listing-image image-three"><span class="tag">NEW LISTING</span><button class="save-btn" aria-label="Save property">♡</button><span class="image-label">A COSY PLACE TO RESET</span></div>
+          <div class="listing-content"><div class="listing-location">⌖ &nbsp; GACHIBOWLI, HYDERABAD</div><h3>Minimal 1 BHK Studio</h3><div class="property-meta"><span>▦ 1 Bed</span><span>♧ 1 Bath</span><span>▱ 680 sq.ft.</span></div><div class="listing-bottom"><div><strong>₹12,000</strong><small> / month</small></div><button class="details-btn" data-property="Minimal 1 BHK Studio">View details <span>→</span></button></div></div>
+        </article>
+      </div>
+      <p class="results-note" id="resultsNote">Showing 3 sample homes. Property details are illustrative for this UI/UX project.</p>
+    </section>
+
+    <section class="how-section" id="how"><div class="section-wrap how-inner"><div><div class="eyebrow">A CLEARER WAY TO MOVE</div><h2>Finding home,<br><em>made simpler.</em></h2><p class="section-desc">A focused experience that helps you move from browsing to your next step with confidence.</p></div><div class="steps"><div class="step"><span>01</span><div><b>Search your way</b><p>Choose a location, home type, and budget that work for you.</p></div></div><div class="step"><span>02</span><div><b>Compare the details</b><p>Review rent, room count, amenities, and neighbourhood.</p></div></div><div class="step"><span>03</span><div><b>Connect with the owner</b><p>Send an enquiry to learn more about a property.</p></div></div></div></div></section>
+
+    <section class="contact section-wrap" id="contact"><div class="contact-card"><div><div class="eyebrow">HAVE A QUESTION?</div><h2>Let’s find your<br><em>right fit.</em></h2><p>Have a question about a listing? Send a quick enquiry and take the next step.</p></div><form id="contactForm"><label>Your name<input required placeholder="Enter your name"></label><label>Email address<input required type="email" placeholder="you@example.com"></label><label>What are you looking for?<select><option>I'm looking to rent</option><option>I'd like to list a property</option><option>I have a general question</option></select></label><button class="search-btn" type="submit">Send enquiry <span>→</span></button><small id="formMessage" aria-live="polite"></small></form></div></section>
+  </main>
+  <footer><a class="logo footer-logo" href="#home"><span class="logo-mark">R</span> rent<span>ease</span></a><p>Find a place that feels like yours.</p><small>© 2026 RentEase · UI/UX Internship Project</small></footer>
+
+  <div class="modal" id="propertyModal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="modal-art"></div><div class="modal-body"><div class="eyebrow">PROPERTY OVERVIEW</div><h2 id="modalTitle">Property name</h2><p>Hyderabad, Telangana</p><div class="modal-facts"><span>2 bedrooms</span><span>2 bathrooms</span><span>Parking</span></div><p class="modal-disclaimer">This is a sample property card created to demonstrate the interface. Contact and listing data are not connected to a real estate service.</p><button class="search-btn" id="modalContact">I'm interested <span>→</span></button></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
